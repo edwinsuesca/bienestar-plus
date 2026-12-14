@@ -1,0 +1,56 @@
+[
+  {
+    "id": "dolor-y-fiebre",
+    "name": "Dolor y fiebre",
+    "slug": "dolor-y-fiebre",
+    "icon": "pill",
+    "color": "#b5452c",
+    "tint": "#FBE9E4",
+    "description": "Analgésicos y antipiréticos para el alivio sintomático."
+  },
+  {
+    "id": "gripa-y-respiratorio",
+    "name": "Gripa y respiratorio",
+    "slug": "gripa-y-respiratorio",
+    "icon": "wind",
+    "color": "#1f5e4f",
+    "tint": "#E3F1EC",
+    "description": "Alivio de síntomas de gripa, tos y alergias."
+  },
+  {
+    "id": "digestion",
+    "name": "Digestión",
+    "slug": "digestion",
+    "icon": "stomach",
+    "color": "#8a6412",
+    "tint": "#F8EFD9",
+    "description": "Bienestar digestivo y alivio de la acidez."
+  },
+  {
+    "id": "vitaminas-y-nutricion",
+    "name": "Vitaminas y nutrición",
+    "slug": "vitaminas-y-nutricion",
+    "icon": "leaf",
+    "color": "#3f6b37",
+    "tint": "#EAF2E4",
+    "description": "Suplementos para complementar tu alimentación."
+  },
+  {
+    "id": "cuidado-personal",
+    "name": "Cuidado personal",
+    "slug": "cuidado-personal",
+    "icon": "sparkles",
+    "color": "#96535d",
+    "tint": "#F7E8EB",
+    "description": "Cuidado diario para tu piel, cabello y sonrisa."
+  },
+  {
+    "id": "bebes-y-botiquin",
+    "name": "Bebés y botiquín",
+    "slug": "bebes-y-botiquin",
+    "icon": "heart",
+    "color": "#4a5d94",
+    "tint": "#E9ECF7",
+    "description": "Cuidado para los más pequeños y primeros auxilios."
+  }
+]

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · Panel administrativo · Bienestar Plus</title>
+  <meta name="description" content="Acceso al panel administrativo de Bienestar Plus.">
+  <meta name="theme-color" content="#0f4c3a">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../assets/brand/logo-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/brand/logo-mark.png">
+  <link rel="preload" href="../assets/fonts/fraunces-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/manrope-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:site_name" content="Droguería Bienestar Plus">
+  <meta property="og:title" content="Iniciar sesión · Panel administrativo · Bienestar Plus">
+  <meta property="og:description" content="Acceso al panel administrativo de Bienestar Plus.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bienestarplus.example/admin/">
+  <meta property="og:image" content="https://bienestarplus.example/assets/img/og.jpg">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/public.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script src="../assets/js/data.generated.js" defer></script>
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/utils.js" defer></script>
+  <script src="../assets/js/store.js" defer></script>
+  <script src="../assets/js/components.js" defer></script>
+  <script src="../assets/js/admin.js" defer></script>
+</head>
+<body data-base="../" data-page="admin-login">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <main id="contenido" class="admin-login">
+    <aside class="admin-login__brand">
+      <img class="admin-login__logo" src="../assets/brand/logo-light.svg" alt="Droguería Bienestar Plus">
+      <div class="admin-login__quote">
+        <span class="admin-login__quote-mark">“</span>
+        <p>El catálogo y los pedidos trabajan sobre el mismo inventario: lo que el cliente ve disponible es lo que hay en la estantería.</p>
+        <cite>Droguería Bienestar Plus</cite>
+      </div>
+      
+    </aside>
+    <div class="admin-login__form-wrap">
+      <div class="admin-login__card">
+        <span class="eyebrow">Acceso restringido</span>
+        <h1>Panel administrativo</h1>
+        <p>Gestiona productos, inventario, pedidos y la configuración de la droguería.</p>
+        <form class="admin-login__form" data-login-form novalidate>
+          <div class="field">
+            <label for="admin-email">Correo electrónico</label>
+            <input class="input" id="admin-email" type="email" autocomplete="username" placeholder="Correo electrónico">
+          </div>
+          <div class="field">
+            <label for="admin-password">Contraseña</label>
+            <div class="password-wrap">
+              <input class="input" id="admin-password" type="password" autocomplete="current-password" placeholder="••••••••••••">
+              <button type="button" class="password-toggle" data-password-toggle aria-label="Mostrar contraseña"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.06 12.35a1 1 0 0 1 0-.7C3.42 8.34 7.33 5.5 12 5.5s8.59 2.84 9.94 6.15a1 1 0 0 1 0 .7C20.58 15.66 16.67 18.5 12 18.5S3.42 15.66 2.06 12.35Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="form-error" data-login-error role="alert"></div>
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Iniciar sesión <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+        </form>
+        <a class="admin-login__back" href="../index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg> Volver al sitio</a>
+      </div>
+    </div>
+  </main>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <dialog class="modal modal--sm" id="confirm-dialog">
+    <div class="modal__body" style="text-align:center;padding:28px 24px">
+      <h2 id="confirm-title" style="font-size:1.4rem">¿Confirmar la acción?</h2>
+      <p id="confirm-message" class="muted" style="margin-top:10px;font-size:0.86rem"></p>
+      <div class="cluster" style="justify-content:center;margin-top:20px">
+        <button class="btn btn--secondary" id="confirm-cancel">Cancelar</button>
+        <button class="btn btn--primary" id="confirm-ok">Confirmar</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

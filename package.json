@@ -1,0 +1,12 @@
+{
+  "name": "bienestar-plus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de la Droguería Bienestar Plus",
+  "scripts": {
+    "start": "node server.js",
+    "sistema": "node src/app/sistema.js",
+    "api": "node src/app/api-server.js",
+    "test": "node --test"
+  }
+}

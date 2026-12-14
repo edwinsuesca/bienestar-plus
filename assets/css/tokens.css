@@ -1,0 +1,174 @@
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/fraunces-400-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/fraunces-400-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/fraunces-italic-400-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/fraunces-italic-400-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/manrope-400-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../fonts/manrope-400-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/ibm-plex-mono-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/ibm-plex-mono-500-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Marca */
+  --bp-green-950: #082a20;
+  --bp-green-900: #0b3b2d;
+  --bp-green-800: #0f4c3a;
+  --bp-green-700: #1a5e49;
+  --bp-green-600: #2f7d6b;
+  --bp-green-100: #e3f1ec;
+  --bp-sage-200: #dce8df;
+  --bp-sage-100: #eef5f0;
+
+  --bp-coral-600: #b5452c;
+  --bp-coral-500: #c34a33;
+  --bp-coral-100: #fbe9e4;
+
+  --bp-gold-600: #8a6412;
+  --bp-gold-500: #c99a3d;
+  --bp-gold-100: #f8efd9;
+
+  --bp-cream-50: #fbf7ef;
+  --bp-cream-100: #f7f1e6;
+  --bp-cream-200: #efe6d6;
+  --bp-cream-300: #e4dccd;
+
+  --bp-white: #fffdf8;
+  --bp-ink-900: #142b26;
+  --bp-ink-700: #3e554d;
+  --bp-ink-500: #5e7068;
+  --bp-ink-400: #586a62;
+
+  --bp-success: #216b4b;
+  --bp-success-bg: #e5f4ec;
+  --bp-warning: #8a5a15;
+  --bp-warning-bg: #fdf3df;
+  --bp-danger: #b42318;
+  --bp-danger-bg: #fdecea;
+  --bp-info: #1d4ed8;
+  --bp-info-bg: #eaf1ff;
+
+  --bp-border: var(--bp-cream-300);
+  --bp-border-strong: #d7cbb8;
+  --bp-surface: var(--bp-white);
+  --bp-bg: var(--bp-cream-50);
+  --bp-text: var(--bp-ink-900);
+  --bp-text-muted: var(--bp-ink-500);
+
+  /* Tipografía */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Radios */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-xs: 0 1px 2px rgba(20, 43, 38, 0.05);
+  --shadow-sm: 0 2px 8px rgba(20, 43, 38, 0.06);
+  --shadow-md: 0 10px 30px rgba(20, 43, 38, 0.08);
+  --shadow-lg: 0 24px 60px rgba(20, 43, 38, 0.12);
+  --shadow-coral: 0 12px 28px rgba(229, 103, 74, 0.24);
+
+  /* Layout */
+  --container: 1240px;
+  --container-narrow: 980px;
+  --container-wide: 1440px;
+  --header-height: 88px;
+  --announcement-height: 36px;
+  --admin-sidebar: 264px;
+
+  /* Transiciones */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition: 180ms var(--ease);
+  --transition-slow: 420ms var(--ease);
+
+  /* Capas */
+  --z-header: 40;
+  --z-drawer: 80;
+  --z-modal: 90;
+  --z-toast: 100;
+}

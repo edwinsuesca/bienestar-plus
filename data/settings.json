@@ -1,0 +1,27 @@
+{
+  "storeName": "Droguería Bienestar Plus",
+  "shortName": "Bienestar Plus",
+  "tagline": "Tu droguería de confianza, ahora a un clic.",
+  "whatsapp": "573000000000",
+  "whatsappDisplay": "+57 300 000 0000",
+  "phone": "+57 600 000 0000",
+  "phoneDisplay": "(600) 000 0000",
+  "email": "contacto@bienestarplus.example",
+  "address": "Calle 00 # 00-00, Barrio Centro",
+  "city": "Tunja, Boyacá",
+  "hours": "Lun a sáb: 8:00 a. m. – 8:00 p. m. / Dom: 9:00 a. m. – 2:00 p. m.",
+  "deliveryFee": 5000,
+  "freeShippingThreshold": 50000,
+  "reservationMinutes": 30,
+  "announcement": "Domicilio gratis en Tunja por compras superiores a $50.000",
+  "admin": {
+    "name": "Administrador",
+    "email": "admin@bienestarplus.example",
+    "password": "Bienestar2026*",
+    "role": "Administrador"
+  },
+  "currency": "COP",
+  "orderPrefix": "BP",
+  "orderStart": 38,
+  "version": "1.0.0"
+}

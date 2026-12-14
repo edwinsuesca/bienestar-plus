@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configuración · Panel administrativo · Bienestar Plus</title>
+  <meta name="description" content="Configuración del panel administrativo de Bienestar Plus.">
+  <meta name="theme-color" content="#0f4c3a">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="../../assets/brand/logo-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/brand/logo-mark.png">
+  <link rel="preload" href="../../assets/fonts/fraunces-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/manrope-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:site_name" content="Droguería Bienestar Plus">
+  <meta property="og:title" content="Configuración · Panel administrativo · Bienestar Plus">
+  <meta property="og:description" content="Configuración del panel administrativo de Bienestar Plus.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bienestarplus.example/admin/configuracion/">
+  <meta property="og:image" content="https://bienestarplus.example/assets/img/og.jpg">
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/public.css">
+  <link rel="stylesheet" href="../../assets/css/admin.css">
+  <script src="../../assets/js/data.generated.js" defer></script>
+  <script src="../../assets/js/icons.js" defer></script>
+  <script src="../../assets/js/utils.js" defer></script>
+  <script src="../../assets/js/store.js" defer></script>
+  <script src="../../assets/js/components.js" defer></script>
+  <script src="../../assets/js/admin.js" defer></script>
+</head>
+<body data-base="../../" data-page="admin-settings">
+  <a class="skip-link" href="#admin-content">Saltar al contenido</a>
+  <div class="admin-shell">
+    <div class="admin-sidebar__backdrop" data-admin-backdrop></div>
+    <aside class="admin-sidebar" aria-label="Navegación del panel">
+      <a class="admin-sidebar__brand" href="../../admin/panel/index.html"><img src="../../assets/brand/logo-light.svg" alt="Droguería Bienestar Plus — Panel"></a>
+      <nav class="admin-sidebar__nav">
+        <span class="admin-sidebar__label">Operación</span>
+        <a class="admin-nav-link" href="../../admin/panel/index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg><span>Panel</span></a>
+        <a class="admin-nav-link" href="../../admin/productos/index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>Productos</span></a>
+        <a class="admin-nav-link" href="../../admin/inventario/index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></svg><span>Inventario</span></a>
+        <a class="admin-nav-link" href="../../admin/pedidos/index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Pedidos</span><span class="admin-nav-link__badge" data-pending-count hidden>0</span></a>
+        <a class="admin-nav-link is-active" href="../../admin/configuracion/index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>Configuración</span></a>
+      </nav>
+      <div class="admin-sidebar__foot">
+        <a class="admin-sidebar__link" href="../../index.html" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Ver sitio público</a>
+        <div class="admin-user">
+          <span class="admin-user__avatar" data-admin-avatar>A</span>
+          <div style="min-width:0">
+            <div class="admin-user__name" data-admin-name>Administrador</div>
+            <div class="admin-user__role" data-admin-email>admin@bienestarplus.example</div>
+          </div>
+          <button class="admin-user__logout" data-admin-logout aria-label="Cerrar sesión"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
+        </div>
+      </div>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <div class="admin-topbar__title">
+          <button class="icon-button admin-menu-button" data-admin-menu aria-label="Abrir menú"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+          <div>
+            <div class="admin-topbar__crumbs">Panel administrativo</div>
+            <h1>Configuración</h1>
+          </div>
+        </div>
+        <div class="admin-topbar__actions">
+          <a class="btn btn--secondary btn--sm" href="../../index.html" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg> Ver sitio</a>
+        </div>
+      </header>
+      <main class="admin-content" id="admin-content" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="admin-overlays"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <dialog class="modal modal--sm" id="confirm-dialog">
+    <div class="modal__body" style="text-align:center;padding:28px 24px">
+      <h2 id="confirm-title" style="font-size:1.4rem">¿Confirmar la acción?</h2>
+      <p id="confirm-message" class="muted" style="margin-top:10px;font-size:0.86rem"></p>
+      <div class="cluster" style="justify-content:center;margin-top:20px">
+        <button class="btn btn--secondary" id="confirm-cancel">Cancelar</button>
+        <button class="btn btn--primary" id="confirm-ok">Confirmar</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
