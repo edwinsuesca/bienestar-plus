@@ -6,7 +6,7 @@
   var SESSION_KEY = 'bp:adminSession:v1';
   var LAST_ORDER_KEY = 'bp:lastOrder:v1';
   var DRAFT_KEY = 'bp:checkoutDraft:v1';
-  var SEED_VERSION = 6;
+  var SEED_VERSION = 7;
 
   var STATUS_LABELS = {
     pendiente_envio: 'Pendiente de envío',
